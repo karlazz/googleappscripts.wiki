@@ -1,0 +1,1 @@
+What little I have discovered re: permissions and authorization.
