@@ -25,9 +25,9 @@ SpreadsheetApp.setActiveSpreadsheet(ss);
 
 // This code sets a sheet inside the active spreadsheet to be active, creates new if needed.  
 
-function setSpreadSheet(handle) {  
-    var activeSpreadsheet = SpreadsheetApp.getActiveSpreadsheet();  
-    var subidSheet = activeSpreadsheet.getSheetByName(handle);  
+    function setSpreadSheet(handle) {  
+         var activeSpreadsheet = SpreadsheetApp.getActiveSpreadsheet();  
+         var subidSheet = activeSpreadsheet.getSheetByName(handle);  
     
     if (subidSheet != null) {  
         activeSpreadsheet.setActiveSheet(subidSheet);  
@@ -37,4 +37,4 @@ function setSpreadSheet(handle) {
       subidSheet.setName(handle);  
     }  
     return activeSpreadsheet.getActiveSheet();  
-} 
+     } 
