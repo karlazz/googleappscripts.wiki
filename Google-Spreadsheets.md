@@ -12,12 +12,12 @@ SpreadsheetApp.getActive().setActiveSheet(ss);
 ss.clear();  
   
 -- Here is a way to find and make a spreadsheet active  
-// Logs the name of every file in the user's Drive.  
+// Lists the name of every file in the user's Drive.  
 var files = DriveApp.getFiles();  
 while (files.hasNext()) {  
   var file = files.next();  
   console.log(file.getName());  
-  // file.getId();  
+ file.getId();  // get the id here ... match on name for instance ...
 }  
 // The code below makes the spreadsheet with key "1234567890" the active spreadsheet  
 var ss = SpreadsheetApp.openById("1234567890");  
